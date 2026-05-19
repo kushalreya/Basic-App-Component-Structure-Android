@@ -167,6 +167,12 @@ BS Item 3 → Bottom Sheet icon + title
 
 ---
 
+## 📱 Demo
+
+https://github.com/user-attachments/assets/eec95fac-1ca0-4b2e-88c3-c35e76c76836
+
+---
+
 ## 🚀 Purpose of this Project
 
 This template was created for:
